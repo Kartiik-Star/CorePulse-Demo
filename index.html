@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CorePulse — Hardware Monitor</title>
+    <meta name="description" content="CorePulse v0.3 free open-source hardware monitor, full benchmark suite (CPU, WebGL2 GPU, RAM, SSD, Wi-Fi), PDF reports, and customizable .cpskin.json overlay studio for Windows 11, macOS (Apple Silicon & Intel), and Linux." />
+    <meta property="og:title" content="CorePulse — Hardware Monitor" />
+    <meta property="og:description" content="CorePulse v0.3 free open-source hardware monitor, full benchmark suite (CPU, WebGL2 GPU, RAM, SSD, Wi-Fi), PDF reports, and customizable .cpskin.json overlay studio for Windows 11, macOS (Apple Silicon & Intel), and Linux." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/corepulse/CorePulse.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="./assets/corepulse/CorePulse.png" />
+    <link rel="icon" type="image/x-icon" href="./assets/corepulse/CorePulse.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/corepulse/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./assets/corepulse/CorePulse.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-CBAC4l7k.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ClR3RcrW.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  <script>
+(function(){
+  if(window.location.protocol!=="file:")return;
+  var root=document.getElementById("root");
+  if(!root)return;
+  root.style.cssText="font-family:system-ui,-apple-system,sans-serif;background:#F4F6FA;color:#0E1D30;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;";
+  var card=document.createElement("div");
+  card.style.cssText="max-width:560px;background:#fff;border:1px solid #DCE3EC;border-radius:14px;padding:24px;box-shadow:0 12px 32px rgba(14,29,48,0.08);";
+  var h=document.createElement("h1");
+  h.style.cssText="margin:0 0 8px;font-size:20px;";
+  h.textContent="CorePulse Demo Must Run via HTTP or GitHub Pages";
+  var p=document.createElement("p");
+  p.style.cssText="margin:0 0 12px;font-size:14px;line-height:1.55;color:#475569;";
+  p.textContent="Browsers block module scripts when opened directly as file://. To preview on your PC or host it:";
+  var ul=document.createElement("ul");
+  ul.style.cssText="margin:0 0 14px;padding-left:20px;font-size:13.5px;line-height:1.6;color:#334155;";
+  ["Windows: double-click Preview-Demo-Windows.bat in this folder",
+   "macOS / Linux: run ./preview-demo-mac-linux.sh (or python3 -m http.server 8080)",
+   "GitHub Pages: upload all extracted files to your CorePulse-Demo repo"].forEach(function(line){
+    var li=document.createElement("li"); li.textContent=line; ul.appendChild(li);
+  });
+  var foot=document.createElement("p");
+  foot.style.cssText="margin:0;font-size:12px;color:#64748B;";
+  foot.textContent="MIT License · Zero data collection · 100% browser-local demo";
+  card.appendChild(h); card.appendChild(p); card.appendChild(ul); card.appendChild(foot);
+  root.appendChild(card);
+})();
+</script>
+  </body>
+</html>
+
