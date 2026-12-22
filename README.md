@@ -29,16 +29,3 @@
 
 - **I Do Not Collect Any Data:** I am just a tech lover building free, open-source software to make life easier for gamers, creators, and everyday PC users. Everything runs locally in your browser.
 - **Help Us Qualify for SignPath Code Signing:** CorePulse’s initial free SignPath Foundation application was declined because the project is still brand-new. If you enjoy CorePulse, please **share this demo and [give CorePulse a Star on GitHub](https://github.com/Kartiik-Star/CorePulse)** — stars and community users help qualify CorePulse for trusted signed installers!
-
----
-
-## Preview Locally or Host on GitHub Pages
-
-### Host on GitHub Pages
-1. Upload **all files and folders** in this package (including `.nojekyll`, `index.html`, `assets/`, and `downloads/`) to `CorePulse-Demo`.
-2. Go to **Settings → Pages → Build and deployment**, pick **Deploy from a branch → `main` → `/ (root)`**, and save.
-
-### Run Locally on Your PC
-Browsers block ES module apps if you double-click `index.html` directly over `file://`. Use either launcher instead:
-- **Windows:** Double-click `Preview-Demo-Windows.bat`
-- **macOS / Linux:** Run `./preview-demo-mac-linux.sh` (or `python3 -m http.server 8080`) and open `http://localhost:8080`
